@@ -1,0 +1,463 @@
+{
+ "spearman": {
+  "Ours": {
+   "Ours": 1.0,
+   "Ours-noctx": 0.866,
+   "IForest": 0.652,
+   "OCSVM": 0.216,
+   "LOF": 0.137,
+   "GMM": 0.553,
+   "AutoEnc": 0.543
+  },
+  "Ours-noctx": {
+   "Ours": 0.866,
+   "Ours-noctx": 1.0,
+   "IForest": 0.757,
+   "OCSVM": 0.316,
+   "LOF": 0.138,
+   "GMM": 0.616,
+   "AutoEnc": 0.657
+  },
+  "IForest": {
+   "Ours": 0.652,
+   "Ours-noctx": 0.757,
+   "IForest": 1.0,
+   "OCSVM": 0.521,
+   "LOF": 0.226,
+   "GMM": 0.874,
+   "AutoEnc": 0.854
+  },
+  "OCSVM": {
+   "Ours": 0.216,
+   "Ours-noctx": 0.316,
+   "IForest": 0.521,
+   "OCSVM": 1.0,
+   "LOF": 0.118,
+   "GMM": 0.428,
+   "AutoEnc": 0.527
+  },
+  "LOF": {
+   "Ours": 0.137,
+   "Ours-noctx": 0.138,
+   "IForest": 0.226,
+   "OCSVM": 0.118,
+   "LOF": 1.0,
+   "GMM": 0.363,
+   "AutoEnc": 0.226
+  },
+  "GMM": {
+   "Ours": 0.553,
+   "Ours-noctx": 0.616,
+   "IForest": 0.874,
+   "OCSVM": 0.428,
+   "LOF": 0.363,
+   "GMM": 1.0,
+   "AutoEnc": 0.714
+  },
+  "AutoEnc": {
+   "Ours": 0.543,
+   "Ours-noctx": 0.657,
+   "IForest": 0.854,
+   "OCSVM": 0.527,
+   "LOF": 0.226,
+   "GMM": 0.714,
+   "AutoEnc": 1.0
+  }
+ },
+ "kendall": {
+  "Ours": {
+   "Ours": 1.0,
+   "Ours-noctx": 0.686,
+   "IForest": 0.464,
+   "OCSVM": 0.178,
+   "LOF": 0.098,
+   "GMM": 0.384,
+   "AutoEnc": 0.381
+  },
+  "Ours-noctx": {
+   "Ours": 0.686,
+   "Ours-noctx": 1.0,
+   "IForest": 0.565,
+   "OCSVM": 0.257,
+   "LOF": 0.098,
+   "GMM": 0.444,
+   "AutoEnc": 0.492
+  },
+  "IForest": {
+   "Ours": 0.464,
+   "Ours-noctx": 0.565,
+   "IForest": 1.0,
+   "OCSVM": 0.4,
+   "LOF": 0.16,
+   "GMM": 0.698,
+   "AutoEnc": 0.679
+  },
+  "OCSVM": {
+   "Ours": 0.178,
+   "Ours-noctx": 0.257,
+   "IForest": 0.4,
+   "OCSVM": 1.0,
+   "LOF": 0.097,
+   "GMM": 0.335,
+   "AutoEnc": 0.395
+  },
+  "LOF": {
+   "Ours": 0.098,
+   "Ours-noctx": 0.098,
+   "IForest": 0.16,
+   "OCSVM": 0.097,
+   "LOF": 1.0,
+   "GMM": 0.269,
+   "AutoEnc": 0.16
+  },
+  "GMM": {
+   "Ours": 0.384,
+   "Ours-noctx": 0.444,
+   "IForest": 0.698,
+   "OCSVM": 0.335,
+   "LOF": 0.269,
+   "GMM": 1.0,
+   "AutoEnc": 0.542
+  },
+  "AutoEnc": {
+   "Ours": 0.381,
+   "Ours-noctx": 0.492,
+   "IForest": 0.679,
+   "OCSVM": 0.395,
+   "LOF": 0.16,
+   "GMM": 0.542,
+   "AutoEnc": 1.0
+  }
+ },
+ "jaccard": {
+  "Ours": {
+   "Ours": 1.0,
+   "Ours-noctx": 0.22,
+   "IForest": 0.134,
+   "OCSVM": 0.086,
+   "LOF": 0.01,
+   "GMM": 0.06,
+   "AutoEnc": 0.111
+  },
+  "Ours-noctx": {
+   "Ours": 0.22,
+   "Ours-noctx": 1.0,
+   "IForest": 0.333,
+   "OCSVM": 0.167,
+   "LOF": 0.013,
+   "GMM": 0.132,
+   "AutoEnc": 0.3
+  },
+  "IForest": {
+   "Ours": 0.134,
+   "Ours-noctx": 0.333,
+   "IForest": 1.0,
+   "OCSVM": 0.319,
+   "LOF": 0.016,
+   "GMM": 0.251,
+   "AutoEnc": 0.306
+  },
+  "OCSVM": {
+   "Ours": 0.086,
+   "Ours-noctx": 0.167,
+   "IForest": 0.319,
+   "OCSVM": 1.0,
+   "LOF": 0.034,
+   "GMM": 0.524,
+   "AutoEnc": 0.359
+  },
+  "LOF": {
+   "Ours": 0.01,
+   "Ours-noctx": 0.013,
+   "IForest": 0.016,
+   "OCSVM": 0.034,
+   "LOF": 1.0,
+   "GMM": 0.035,
+   "AutoEnc": 0.025
+  },
+  "GMM": {
+   "Ours": 0.06,
+   "Ours-noctx": 0.132,
+   "IForest": 0.251,
+   "OCSVM": 0.524,
+   "LOF": 0.035,
+   "GMM": 1.0,
+   "AutoEnc": 0.288
+  },
+  "AutoEnc": {
+   "Ours": 0.111,
+   "Ours-noctx": 0.3,
+   "IForest": 0.306,
+   "OCSVM": 0.359,
+   "LOF": 0.025,
+   "GMM": 0.288,
+   "AutoEnc": 1.0
+  }
+ },
+ "stability_rho": {
+  "Ours": 0.8177461615068159,
+  "Ours-noctx": 0.9960880234864552,
+  "IForest": 0.9862300892512186,
+  "OCSVM": 0.8284310204524619,
+  "LOF": 0.765600757186385,
+  "GMM": 0.9642525095772845,
+  "AutoEnc": 0.7941048483709705
+ },
+ "stability_jac": {
+  "Ours": 0.3510125487905077,
+  "Ours-noctx": 0.9357563008137874,
+  "IForest": 0.8024311872250138,
+  "OCSVM": 0.55832461687824,
+  "LOF": 0.3282234783420226,
+  "GMM": 0.5052321910549684,
+  "AutoEnc": 0.4667289157057256
+ },
+ "n_straight_samples": 1156,
+ "inject": {
+  "contextual (lateral 0.004 g on straight grids)": {
+   "Ours": {
+    "auc": 0.8549805416086947,
+    "auc_sd": 0.004526170029280874,
+    "recall5": 0.10673726434015245
+   },
+   "Ours-noctx": {
+    "auc": 0.7000923517431895,
+    "auc_sd": 0.008697704394973041,
+    "recall5": 0.023348776574408345
+   },
+   "IForest": {
+    "auc": 0.7190034883955397,
+    "auc_sd": 0.005916723788466838,
+    "recall5": 0.030019855595667874
+   },
+   "OCSVM": {
+    "auc": 0.6359389429959874,
+    "auc_sd": 0.028765886818500043,
+    "recall5": 0.01667769755314882
+   },
+   "LOF": {
+    "auc": 0.4392367874498417,
+    "auc_sd": 0.04270285240946304,
+    "recall5": 0.010006618531889291
+   },
+   "GMM": {
+    "auc": 0.6830377270985825,
+    "auc_sd": 0.020412775187635075,
+    "recall5": 0.023348776574408345
+   },
+   "AutoEnc": {
+    "auc": 0.6123067771661322,
+    "auc_sd": 0.02452021199311438,
+    "recall5": 0.030019855595667874
+   }
+  },
+  "global (extra 0.25 g braking)": {
+   "Ours": {
+    "auc": 0.9308661504647834,
+    "auc_sd": 0.008065478481687514,
+    "recall5": 0.5737127958283194
+   },
+   "Ours-noctx": {
+    "auc": 0.9441253805980683,
+    "auc_sd": 0.005813311098081861,
+    "recall5": 0.5470284797432812
+   },
+   "IForest": {
+    "auc": 0.8757116931825055,
+    "auc_sd": 0.01368121770081979,
+    "recall5": 0.2201456077015644
+   },
+   "OCSVM": {
+    "auc": 0.7086857016111144,
+    "auc_sd": 0.03823829599217972,
+    "recall5": 0.20680344965904532
+   },
+   "LOF": {
+    "auc": 0.5255288044683726,
+    "auc_sd": 0.04047424476782328,
+    "recall5": 0.046697553148816684
+   },
+   "GMM": {
+    "auc": 0.6804960377472627,
+    "auc_sd": 0.022980535896754188,
+    "recall5": 0.15009927797833936
+   },
+   "AutoEnc": {
+    "auc": 0.6577033049019014,
+    "auc_sd": 0.1164472008993839,
+    "recall5": 0.1467637384677096
+   }
+  }
+ },
+ "harsh_brake_share": 0.011965606397691059,
+ "sanity": {
+  "Ours": {
+   "precision": 0.22115384615384615,
+   "recall": 0.4623115577889447,
+   "lift": 18.482460378817162
+  },
+  "Ours-noctx": {
+   "precision": 0.4519230769230769,
+   "recall": 0.9447236180904522,
+   "lift": 37.76850599149594
+  },
+  "IForest": {
+   "precision": 0.1346153846153846,
+   "recall": 0.2814070351758794,
+   "lift": 11.250193274062621
+  },
+  "OCSVM": {
+   "precision": 0.09375,
+   "recall": 0.19597989949748743,
+   "lift": 7.834956030150754
+  },
+  "LOF": {
+   "precision": 0.019230769230769232,
+   "recall": 0.04020100502512563,
+   "lift": 1.6071704677232317
+  },
+  "GMM": {
+   "precision": 0.0673076923076923,
+   "recall": 0.1407035175879397,
+   "lift": 5.6250966370313105
+  },
+  "AutoEnc": {
+   "precision": 0.27163461538461536,
+   "recall": 0.5678391959798995,
+   "lift": 22.701282856590645
+  }
+ },
+ "driver_rho": {
+  "Ours": {
+   "Ours": 1.0,
+   "Ours-noctx": 0.964,
+   "IForest": 0.913,
+   "OCSVM": 0.62,
+   "LOF": -0.296,
+   "GMM": 0.916,
+   "AutoEnc": 0.821
+  },
+  "Ours-noctx": {
+   "Ours": 0.964,
+   "Ours-noctx": 1.0,
+   "IForest": 0.964,
+   "OCSVM": 0.702,
+   "LOF": -0.171,
+   "GMM": 0.89,
+   "AutoEnc": 0.898
+  },
+  "IForest": {
+   "Ours": 0.913,
+   "Ours-noctx": 0.964,
+   "IForest": 1.0,
+   "OCSVM": 0.752,
+   "LOF": -0.123,
+   "GMM": 0.88,
+   "AutoEnc": 0.905
+  },
+  "OCSVM": {
+   "Ours": 0.62,
+   "Ours-noctx": 0.702,
+   "IForest": 0.752,
+   "OCSVM": 1.0,
+   "LOF": -0.09,
+   "GMM": 0.605,
+   "AutoEnc": 0.728
+  },
+  "LOF": {
+   "Ours": -0.296,
+   "Ours-noctx": -0.171,
+   "IForest": -0.123,
+   "OCSVM": -0.09,
+   "LOF": 1.0,
+   "GMM": -0.241,
+   "AutoEnc": -0.051
+  },
+  "GMM": {
+   "Ours": 0.916,
+   "Ours-noctx": 0.89,
+   "IForest": 0.88,
+   "OCSVM": 0.605,
+   "LOF": -0.241,
+   "GMM": 1.0,
+   "AutoEnc": 0.72
+  },
+  "AutoEnc": {
+   "Ours": 0.821,
+   "Ours-noctx": 0.898,
+   "IForest": 0.905,
+   "OCSVM": 0.728,
+   "LOF": -0.051,
+   "GMM": 0.72,
+   "AutoEnc": 1.0
+  }
+ },
+ "top5": {
+  "Ours": [
+   1,
+   3,
+   13,
+   16,
+   17
+  ],
+  "Ours-noctx": [
+   1,
+   3,
+   13,
+   16,
+   17
+  ],
+  "IForest": [
+   1,
+   3,
+   4,
+   13,
+   16
+  ],
+  "OCSVM": [
+   1,
+   3,
+   13,
+   17,
+   18
+  ],
+  "LOF": [
+   1,
+   4,
+   8,
+   9,
+   15
+  ],
+  "GMM": [
+   1,
+   3,
+   6,
+   10,
+   13
+  ],
+  "AutoEnc": [
+   1,
+   3,
+   4,
+   13,
+   17
+  ]
+ },
+ "top5_overlap_ctx": {
+  "Ours": 5,
+  "Ours-noctx": 5,
+  "IForest": 4,
+  "OCSVM": 4,
+  "LOF": 1,
+  "GMM": 3,
+  "AutoEnc": 4
+ },
+ "latency_ms": {
+  "IForest": 7.052000776666697,
+  "OCSVM": 0.10009563333331546,
+  "LOF": 0.31265437666661455,
+  "GMM": 0.12291704333316981,
+  "AutoEnc": 0.0617034766666317,
+  "Ours": 0.0026098666667924895
+ }
+}
