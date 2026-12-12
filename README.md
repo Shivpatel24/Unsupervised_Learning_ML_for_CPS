@@ -45,8 +45,8 @@
 
 **Contributions** (work shared equally, about one third each; all three members reviewed the full report and code):
 
-- **Pranav Jigar Thakkar (29038):** data cleaning and feature engineering (`common.py`), Task 1 (PCA, t-SNE, clustering and choice of k, regime naming; `task1.py`, `task1b.py`, `task1fig.py`), report sections 1-2.
-- **Shiv Nitinkumar Patel (28829):** grid adjacency graph, Task 2 (driver vs. location, grid types, driver styles, within-drive change; `task2.py`), Task 3 score design, shrinkage and bootstrap confidence (`task3.py`, `ctxscore.py`, `fig3.py`), report sections 3-4.
-- **Sachin (29200):** Task 4 benchmarking (baselines, stability, injection test, latency; `task4.py`, `fig4.py`), Bonus analysis (`bonus.py`), CSV export and `run_all.sh`/readme, report sections 5-7.
+- **Pranav Jigar Thakkar (29038)** 
+- **Shiv Nitinkumar Patel (28829)** 
+- **Sachin (29200)** 
 
 
