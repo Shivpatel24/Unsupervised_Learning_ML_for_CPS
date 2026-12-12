@@ -17,7 +17,6 @@
    ```bash
    cd code && bash run_all.sh
    ```
-   This takes about 4 minutes on a laptop CPU and writes everything to `../out`.
 
 - **Requirements:** Python 3.13, numpy, pandas, scipy, scikit-learn >= 1.3 (we used 1.9.1), matplotlib, openpyxl.
 - **Random seed:** `SEED = 0` in `code/common.py` (all models, bootstraps, permutations; injection seeds 100-102).
